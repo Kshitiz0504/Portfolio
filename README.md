@@ -14,8 +14,23 @@ This portfolio showcases my projects, technical skills, internship experience, a
 
 ## 📸 Preview
 
-![Portfolio Preview](public/images/Preview1.png)(public/images/Preview2.png)(public/images/Preview13.png)(public/images/Preview4.png)(public/images/Preview5.png)(public/images/Preview6.png)(public/images/Preview7.png)(public/images/Preview8.png)(public/images/Preview9.png)
+## 📸 Preview
 
+![Home](public/Images/Preview1.png)
+
+![About](public/Images/Preview2.png)
+
+![Skills](public/Images/Preview3.png)
+
+![Projects](public/Images/Preview4.png)
+
+![Experience](public/Images/Preview6.png)
+
+![Achievements](public/Images/Preview7.png)
+
+![Coding Profiles](public/Images/Preview8.png)
+
+![Contact](public/Images/Preview9.png)
 ---
 
 ## ✨ Features
