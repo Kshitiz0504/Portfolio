@@ -8,7 +8,7 @@ This portfolio showcases my projects, technical skills, internship experience, a
 
 ## 🌐 Live Demo
 
-🔗 https://your-portfolio-link.vercel.app
+🔗 https://portfolio-amber-alpha-62.vercel.app/
 
 ---
 
