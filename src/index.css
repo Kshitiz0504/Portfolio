@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&:not(:where(.light, .light *)));
 
 /* ── Portfolio design system ────────────────────────────────────────────
  * Fonts are loaded via <link> in src/routes/__root.tsx.
@@ -145,6 +145,20 @@
     oklch(1 0 0 / 60%) 100%
   );
   --shadow-soft: 0 18px 45px -22px oklch(0.22 0.04 265 / 25%);
+    --primary: oklch(0.546 0.215 262.9);   /* #2563EB */
+  --secondary: oklch(0.511 0.096 186.4); /* #0F766E */
+  --secondary-foreground: oklch(0.984 0.003 247.858);
+  --accent: oklch(0.558 0.288 302.3);    /* #9333EA */
+  --ring: oklch(0.546 0.215 262.9);
+  --muted-foreground: oklch(0.46 0.035 258); /* replaces the existing 0.5 line */
+  --gradient-brand: linear-gradient(
+    120deg,
+    oklch(0.546 0.215 262.9) 0%,
+    oklch(0.511 0.096 186.4) 50%,
+    oklch(0.558 0.288 302.3) 100%
+  );
+  --shadow-glow: 0 0 0 1px oklch(0.22 0.04 265 / 8%), 0 18px 40px -26px
+    color-mix(in oklab, var(--primary) 30%, transparent);
 }
 
 @theme inline {
@@ -242,3 +256,14 @@
   margin-inline: auto;
   padding-inline: 1.25rem;
 }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem; /* navbar height + a little breathing room */
+}
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+.bg-glow { opacity: 0.35; }
+.dark .bg-glow { opacity: 0.6; }

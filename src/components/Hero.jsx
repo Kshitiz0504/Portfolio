@@ -24,7 +24,7 @@ export default function Hero() {
             className="glass inline-flex items-center gap-2 rounded-full px-4 py-1.5 font-mono text-xs text-muted-foreground"
           >
             <span className="size-2 rounded-full bg-secondary" />
-            Open to SDE, Frontend and Backend roles
+            Open to SDE, Full Stack and ML roles
           </motion.span>
 
           <motion.h1

@@ -79,7 +79,7 @@ export default function Contact() {
         <motion.div variants={fadeUp} className="glass rounded-3xl p-7">
           <h3 className="text-xl font-semibold">Get in touch</h3>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            I'm currently open to Software Engineer, Frontend, Full Stack and SDE Intern
+            I'm currently open to SDE, Full Stack and ML Engineer Intern
             opportunities.
           </p>
           <a

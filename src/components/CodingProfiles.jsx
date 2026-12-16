@@ -12,7 +12,7 @@ export default function CodingProfiles() {
       id="profiles"
       eyebrow="Coding profiles"
       title="Where I practice"
-      description="Links and stats are placeholders — update them in portfolioData.js."
+      
     >
       <motion.ul
         variants={stagger}

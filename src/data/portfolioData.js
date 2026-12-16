@@ -7,30 +7,41 @@
 export const personal = {
   name: "Kshitiz Shukla",
   shortName: "Kshitiz",
-  roles: ["Software Engineer", "Full Stack Developer", "Problem Solver"],
-  tagline:
-    "I build scalable full-stack web applications using React, Node.js, Express and MongoDB. Passionate about solving complex problems with efficient algorithms and creating intuitive user experiences.",
-  location: "Delhi, India",
-  email: "kshitizshukla05@gmail.com", // ← update
-  resumeUrl: "/Resume_Final.pdf", // ← drop your resume in /public as resume.pdf
-  about: [
-    "I'm an Electronics and Communication Engineering undergraduate with a strong passion for software engineering. My journey into development began through Data Structures & Algorithms and has evolved into building scalable full-stack web applications using the MERN stack.",
-    "I enjoy solving algorithmic problems, designing intuitive user interfaces, and building end-to-end applications that deliver real-world value."
-  ],
-  highlights: [
-    { label: "DSA Problems", value: "400+" },
-    { label: "Projects", value: "10+" },
-    { label: "Tech Stack", value: "MERN" },
-    {
-  label: "Open To",
-  value: [
-    "SDE Roles",
-    "Frontend Developer",
-    "Backend Developer",
-  ],
+  
+roles: [
+  "Software Engineer",
+  "Full Stack Developer",
+  "Applied ML Enthusiast"
+],
+
+tagline:
+  "I build scalable web applications and intelligent solutions using modern technologies. Passionate about software engineering, problem-solving, and applying machine learning to solve real-world challenges.",
+
+location: "Delhi, India",
+email: "kshitizshukla05@gmail.com",
+resumeUrl: "/Kshitiz_Shukla_Resume_combined.pdf",
+
+about: [
+  "I'm a final-year ECE student at MSIT with a passion for software engineering, full-stack development, and applied machine learning.",
+
+ "I enjoy turning complex problems into practical solutions, building intuitive applications, and exploring the intersection of software and artificial intelligence."
+  
+],
+
+highlights: [
+  { label: "DSA Problems", value: "400+" },
+  { label: "Projects Built", value: "10+" },
+  { label: "Primary Stack", value: "MERN" },
+  {
+    label: "Areas of Interest",
+    value: [
+      "Software Engineering",
+      "Full Stack Development",
+      "Applied Machine Learning"
+    ],
   },
-  ],
-};
+],
+}
 
 export const socials = [
   { name: "GitHub", icon: "github", url: "https://github.com/Kshitiz0504" },
@@ -43,7 +54,7 @@ export const skills = [
   {
     category: "Languages",
     icon: "code",
-    items: ["C", "C++", "JavaScript", "HTML", "CSS"],
+    items: ["C", "C++", , "Python", "JavaScript", "HTML", "CSS"],
   },
   {
     category: "Frontend",
@@ -56,23 +67,45 @@ export const skills = [
     items: ["Node.js", "Express.js", "REST APIs"],
   },
   { category: "Database", icon: "database", items: ["MongoDB", "SQL"] },
+{
+  category: "Machine Learning",
+  icon: "ml",
+  items: [
+    "Supervised Learning",
+    "Unsupervised Learning",
+    "Scikit-learn",
+    "Model Evaluation",
+    "Feature Engineering"
+  ],
+},
   {
     category: "Platforms",
     icon: "tools",
-    items: ["Git", "GitHub", "VS Code", "Postman", "Vercel", "Render"],
+    items: ["Git", "GitHub", "VS Code", "Postman", "Vercel", "Render", "Jupyter Notebook"],
   },
+{
+  category: "Core Subjects",
+  icon: "core",
+  items: [
+    "Data Structures & Algorithms",
+    "OOP",
+    "DBMS",
+    "Operating Systems",
+    "Computer Networks"
+  ],
+},
+{
+  category: "Libraries",
+  icon: "libraries",
+  items: [
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Seaborn",
+    "Joblib"
+  ],
+},
 
-  {
-    category: "Libraries",
-    icon: "libraries",
-    items: ["Redux Toolkit", "JWT", "Axios", "Framer Motion"]
-  },
-
-  {
-    category: "Core Subjects",
-    icon: "code",
-    items: ["OOPS", "Database Management Systems", "Computer Networks", "Operating System", "Signals And Systems"],
-  },
   
 ];
 
@@ -93,6 +126,23 @@ export const projects = [
       "JWT auth with protected dashboards",
     ],
   },
+  
+  {
+  title: "Mental Health Score",
+  image: "/Images/Mental_Health.png",
+  blurb:
+    "An ML-powered mental wellness assessment platform that predicts mental health scores based on lifestyle, academic, and behavioral factors.",
+  tech: ["Python", "FastAPI", "Scikit-learn", "Random Forest", "NumPy", "Pandas"],
+  github: "https://github.com/Kshitiz0504/Mental-Health_Signal",
+  demo: "https://mental-health-signal-1-0p4f.onrender.com/",
+  accent: "accent",
+  features: [
+    "Developed and deployed an end-to-end ML application predicting student mental health scores (0–10 scale) from demographic, academic, lifestyle, social-media, and digital-behaviour indicators; not a clinical or diagnostic tool.",
+    "Performed EDA, feature engineering, and preprocessing on 5,000 records (13 columns); compared Linear Regression and Random Forest, with the saved Random Forest pipeline achieving test-set R2 of 0.8776, MAE 0.3472, and RMSE 0.4637.",
+    "Integrated the trained pipeline with FastAPI and built an interactive frontend for user assessments and predictions."
+  ],
+},
+
   {
     title: "MarketMint",
     image: "/Images/MarketMint.png",
@@ -108,6 +158,7 @@ export const projects = [
       "Integrated charts to visualize price movement and volatility."
     ],
   },
+
   {
     title: "SunShield",
     image: "/Images/SunShield.png",
@@ -216,7 +267,7 @@ export const codingProfiles = [
     handle: "Kshitiz_Shukla_05",
     url: "https://leetcode.com/u/Kshitiz_Shukla_05/",
     stats: [
-      { label: "Problems", value: "330+" }
+      { label: "Problems", value: "400+" }
     ],
   },
   {
@@ -225,7 +276,7 @@ export const codingProfiles = [
     handle: "Kshitiz Shukla",
     url: "https://www.geeksforgeeks.org/profile/kshitizsle1n",
     stats: [
-      { label: "Problems", value: "80+" },
+      { label: "Problems", value: "100+" },
     ],
   },
   
